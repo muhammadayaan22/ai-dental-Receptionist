@@ -8,7 +8,7 @@ Instead of manually answering appointment calls, the AI receptionist collects pa
 
 # 🎥 Demo
 
-> 📹 Demo Video: *(Add your Loom or YouTube link here)*
+> 📹 Demo Video: (https://www.linkedin.com/posts/ayaan-ishaq-a724a9328_ai-aiagents-automation-ugcPost-7479476886864216064-mddF/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFKnnLYBxxWENex8_1bYSQjKteubQhr9F_0)
 
 ---
 
