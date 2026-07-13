@@ -98,38 +98,6 @@ Google Sheets   Google Calendar
 
 ---
 
-# 📸 Screenshots
-
-### Voice Conversation
-
-(Add Screenshot)
-
----
-
-### n8n Workflow
-
-(Add Screenshot)
-
----
-
-### Google Calendar Event
-
-(Add Screenshot)
-
----
-
-### Google Sheets
-
-(Add Screenshot)
-
----
-
-### Confirmation Email
-
-(Add Screenshot)
-
----
-
 # 🚀 Future Improvements
 
 - Appointment cancellation
