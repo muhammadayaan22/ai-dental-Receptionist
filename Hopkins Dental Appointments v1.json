@@ -1,0 +1,341 @@
+{
+  "name": "Hopkins Dental Appointments v1",
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "106f4b26-41f9-4d19-b354-e6a993c692eb",
+              "name": "name ",
+              "value": "Muhammad Ayaan",
+              "type": "string"
+            },
+            {
+              "id": "8d4cc1ed-aadf-4d08-af70-193ddf967498",
+              "name": "phone",
+              "value": "03001234567",
+              "type": "string"
+            },
+            {
+              "id": "97da9332-5d67-4624-b155-4e298f4929dd",
+              "name": "email",
+              "value": "muhammadayaan2217@gmail.com",
+              "type": "string"
+            },
+            {
+              "id": "02cf9d38-f2b0-4d46-adf2-6f2a921c6cc3",
+              "name": "service",
+              "value": "General Checkup",
+              "type": "string"
+            },
+            {
+              "id": "af739442-cfff-4049-b1bb-67473c760f77",
+              "name": "date",
+              "value": "2026-07-10",
+              "type": "string"
+            },
+            {
+              "id": "c3f200e0-606d-42a5-a2de-edb5ba9e4ee5",
+              "name": "time",
+              "value": "10:00 AM",
+              "type": "string"
+            },
+            {
+              "id": "d1bba819-ff7a-4e89-a303-be922cb65d7c",
+              "name": "notes",
+              "value": "Test booking",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -1136,
+        -224
+      ],
+      "id": "92100e94-483b-4c75-9def-78350e406410",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1X_VzbBxwoTklYNFS7a7ryfEjNxDrSS40P3Q6nvbM2q4",
+          "mode": "list",
+          "cachedResultName": "Hopkins Dental Appointments",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1X_VzbBxwoTklYNFS7a7ryfEjNxDrSS40P3Q6nvbM2q4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Appointments",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1X_VzbBxwoTklYNFS7a7ryfEjNxDrSS40P3Q6nvbM2q4/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Appointment ID": "=APT-001",
+            "Created At": "=2026-07-01",
+            "Name": "=Muhammad Ayaan",
+            "Phone": "03001234567",
+            "Email": "muhammadayaan2217@gmail.com",
+            "Service": "General Checkup",
+            "Preferred Date": "2026-07-10",
+            "Preferred Time": "10:00 AM",
+            "Status": "Booked",
+            "Notes": "Test booking"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Appointment ID",
+              "displayName": "Appointment ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Created At",
+              "displayName": "Created At",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Service",
+              "displayName": "Service",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Preferred Date",
+              "displayName": "Preferred Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Preferred Time",
+              "displayName": "Preferred Time",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -912,
+        -224
+      ],
+      "id": "89875064-6bb6-4e4b-8313-2d672e0a8158",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "eVNMfSQ2Fh0qZUEL",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "calendar": {
+          "__rl": true,
+          "value": "28d927d3c7e5caa000a1bd75f7e84d9b812e3bb11d85a94da0dbd9bde6cb3b9f@group.calendar.google.com",
+          "mode": "list",
+          "cachedResultName": "Hopkins Dental Appointments"
+        },
+        "additionalFields": {
+          "summary": "General Checkup - Muhammad Ayaan"
+        }
+      },
+      "type": "n8n-nodes-base.googleCalendar",
+      "typeVersion": 1.3,
+      "position": [
+        -688,
+        -224
+      ],
+      "id": "6ab76409-00ca-4729-bb7b-48447979ef7d",
+      "name": "Create an event",
+      "credentials": {
+        "googleCalendarOAuth2Api": {
+          "id": "Pk1a6c4aXv7WPwfi",
+          "name": "Google Calendar account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "muhammadayaan2217@gmail.com",
+        "subject": "Hopkins Dental Health Appointment Confirmation",
+        "emailType": "text",
+        "message": "Hello Muhammad Ayaan,  Your appointment for General Checkup has been scheduled.  Thank you for choosing Hopkins Dental Health.  -Hopkins Dental Health",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -480,
+        -224
+      ],
+      "id": "1cb4bc0e-0e41-409a-9893-1ba40c38954d",
+      "name": "Send a message",
+      "webhookId": "65a10550-8c80-4728-92df-d97c6111b25c",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "9Tp58qfAlLZ2tFr8",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "book-appoinment",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -1376,
+        -224
+      ],
+      "id": "0e9cc64d-a99e-4e5e-a8ec-e24defeb3f49",
+      "name": "Webhook",
+      "webhookId": "977d2518-2fa2-4875-b38f-c2ac76ef5e3d"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet": {
+      "main": [
+        [
+          {
+            "node": "Create an event",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create an event": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "fb42d30b-a479-4164-86b7-18869679070f",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "d32624ec69dcc18fb3dfcc00fd501a5b145b687627b7debda0dbe5a7f46c912f"
+  },
+  "nodeGroups": [],
+  "id": "HMDAHuQesL9OkCvC",
+  "tags": []
+}
